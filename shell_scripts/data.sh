@@ -4,7 +4,7 @@
 
 # check the user is root or not
 
-if [ "($id -u)" -ne 0 ]; then
+if [ "$(id -u)" -ne 0 ]; then
     echo " user dont have admin previlages to run this script"
     exit 1
 fi
